@@ -60,7 +60,7 @@ with st.sidebar:
     ##Nome do desenvolvedor
     st.markdown("---")
     st.markdown(
-        "<small> Desenvolvido por Tiago Fermiano</small>"
+        "Desenvolvido por Tiago Fermiano"
 )
 unsafe_allow_html=True
 
